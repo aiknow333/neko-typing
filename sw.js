@@ -1,6 +1,6 @@
 // kawaiityping：オフライン用のサービスワーカー
 // 中身を変えたら VERSION を上げると、古いキャッシュが入れ替わる
-const VERSION = "neko-typing-v3";
+const VERSION = "neko-typing-v4";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png"];
 const FONT_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
 
