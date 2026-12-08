@@ -1,5 +1,9 @@
 # ねこタイピング / Neko Typing
 
+### ▶ [ここから遊べます / Play now](https://aiknow333.github.io/neko-typing/)
+
+https://aiknow333.github.io/neko-typing/
+
 かわいいきせかえキーボードと打鍵音で遊ぶ、タイピング練習アプリです。
 スマホではフリック入力、PCではローマ字入力で遊べます。
 
