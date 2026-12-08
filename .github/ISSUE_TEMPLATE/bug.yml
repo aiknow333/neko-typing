@@ -1,0 +1,16 @@
+name: 不具合の報告 / Bug report
+description: うまく動かないところを教えてください / Something isn't working
+title: "[不具合] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: どうなった？ / What happened?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 端末・ブラウザ / Device & browser
+      placeholder: "例: iPhone 15 / Safari"

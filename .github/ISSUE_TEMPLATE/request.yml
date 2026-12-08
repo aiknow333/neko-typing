@@ -1,0 +1,31 @@
+name: リクエスト / Request
+description: ほしい機能・スキン・音・お題などを教えてください / Tell us what you'd like to see
+title: "[リクエスト] "
+labels: ["request"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類 / Type
+      options:
+        - 新しいゲーム / New game
+        - きせかえ / Skin
+        - おと / Sound
+        - お題 / Practice text
+        - その他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容 / Details
+      description: どんなものがほしいか、自由に書いてね / Describe your idea
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: ニックネーム（任意） / Nickname (optional)
+  - type: markdown
+    attributes:
+      value: "※ 個人情報（本名・住所・連絡先など）は書かないでください。/ Please don't include personal information."
