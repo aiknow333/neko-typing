@@ -1,4 +1,4 @@
-# ねこタイピング / Neko Typing
+# kawaiityping（カワイイタイピング）
 
 ### ▶ [ここから遊べます / Play now](https://aiknow333.github.io/neko-typing/)
 
