@@ -15,6 +15,14 @@ https://aiknow333.github.io/neko-typing/
 - きせかえ「ほしぞら」× 音「ピアノ」：打つたびに音階が鳴って、メロディになる
 - きせかえ「チョコミント」× 音「コトコト」：低めで丸い、落ち着いた打鍵音
 
+**スマホ版 / On phones**（フリック入力のキーボードも、きせかえに合わせて変わります）
+
+<table><tr>
+<td align="center" width="33%"><img src="docs/phone/typewriter.webp" alt="スマホ版：タイプライター"><br><sub>タイプライター</sub></td>
+<td align="center" width="33%"><img src="docs/phone/starry-night.webp" alt="スマホ版：ほしぞら"><br><sub>ほしぞら</sub></td>
+<td align="center" width="33%"><img src="docs/phone/choco-mint.webp" alt="スマホ版：チョコミント"><br><sub>チョコミント</sub></td>
+</tr></table>
+
 A cute typing practice app with 23 keyboard skins and keystroke sounds.
 Flick input on phones, romaji / QWERTY on PC. UI in Japanese, English, Korean and Chinese.
 
