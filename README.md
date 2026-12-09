@@ -7,10 +7,13 @@ https://aiknow333.github.io/neko-typing/
 かわいいきせかえキーボードと打鍵音で遊ぶ、タイピング練習アプリです。
 スマホではフリック入力、PCではローマ字入力で遊べます。
 
-<img src="docs/banner.webp" alt="おすすめのきせかえ：タイプライター（左）とほしぞら（右）">
+<img src="docs/banner.webp" alt="おすすめのきせかえ：タイプライター（左上）、ほしぞら（右上）、チョコミント（下）">
 
-**おすすめ**：きせかえ「タイプライター」×音「タイプライター」（活字の音と、打ち終わりのベル「チーン」）、
-きせかえ「ほしぞら」×音「ピアノ」（打つたびに音階が鳴って、メロディになる）
+**おすすめの組み合わせ**
+
+- きせかえ「タイプライター」× 音「タイプライター」：活字の音と、打ち終わりのベル「チーン」
+- きせかえ「ほしぞら」× 音「ピアノ」：打つたびに音階が鳴って、メロディになる
+- きせかえ「チョコミント」× 音「コトコト」：低めで丸い、落ち着いた打鍵音
 
 A cute typing practice app with 23 keyboard skins and keystroke sounds.
 Flick input on phones, romaji / QWERTY on PC. UI in Japanese, English, Korean and Chinese.
